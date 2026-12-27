@@ -120,6 +120,8 @@ a{
 
     display:flex;
     flex-direction:column;
+    justify-content:space-between;
+    height:100%;
 }
 
 .involved-card:hover{
@@ -138,7 +140,7 @@ a{
 }
 
 .involved-card p{
-    flex:1;
+    flex-grow:1;
     color:#555;
     line-height:1.7;
 }
